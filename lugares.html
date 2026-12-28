@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lugares de interés — Vinces, Ecuador</title>
+  <meta name="description" content="Conoce los principales atractivos turísticos de Vinces: Humedal Abras de Mantequilla, Malecón del río Vinces, Iglesia San Lorenzo, Regata Guayaquil-Vinces y su casco histórico.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Vinces Turismo — Inicio">
+        <span>Vinces</span>
+        <span class="brand-sub">Los Ríos · Ecuador</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu-principal"
+        aria-label="Abrir menú de navegación"
+      >
+        <span class="nav-toggle-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <nav class="site-nav" id="menu-principal" aria-label="Navegación principal">
+        <a class="nav-link" href="index.html">Inicio</a>
+        <a class="nav-link" href="lugares.html" aria-current="page">Lugares de interés</a>
+        <a class="nav-link" href="gastronomia.html">Gastronomía</a>
+        <a class="nav-link" href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Encabezado de página -->
+    <section class="page-hero" aria-labelledby="titulo-lugares">
+      <div class="container page-hero-grid">
+        <div>
+          <span class="section-label">Atractivos del cantón</span>
+          <h1 id="titulo-lugares">Lugares de interés</h1>
+        </div>
+        <p>
+          Recorre los paisajes de agua dulce, el patrimonio arquitectónico de la época cacaotera y las reservas naturales que definen la identidad de Vinces y su entorno rural.
+        </p>
+      </div>
+    </section>
+
+    <!-- Catálogo con filtro -->
+    <section class="section" aria-label="Listado de atractivos turísticos">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filtrar atractivos por categoría">
+          <button class="filter-btn" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+          <button class="filter-btn" type="button" data-filter="naturaleza" aria-pressed="false">Naturaleza</button>
+          <button class="filter-btn" type="button" data-filter="patrimonio" aria-pressed="false">Patrimonio</button>
+          <button class="filter-btn" type="button" data-filter="rio" aria-pressed="false">Río y deporte</button>
+        </div>
+
+        <div class="place-list">
+          <!-- 1. Humedal Abras de Mantequilla -->
+          <article class="split place-item" id="abras-de-mantequilla" data-category="naturaleza">
+            <figure class="split-media">
+              <img
+                src="assets/img/abras-mantequilla.jpg"
+                alt="Vista del Humedal Abras de Mantequilla rodeado de vegetación tropical en Vinces"
+                width="1280"
+                height="960"
+                loading="lazy"
+              >
+              <figcaption>Humedal Abras de Mantequilla · Sitio Ramsar desde el año 2000.</figcaption>
+            </figure>
+            <div class="split-copy">
+              <span class="section-label">Naturaleza · Ecoturismo</span>
+              <h2>Humedal Abras de Mantequilla</h2>
+              <p class="lead">
+                Uno de los ecosistemas de agua dulce más relevantes del litoral ecuatoriano, ubicado a unos 10 kilómetros de la cabecera cantonal.
+              </p>
+              <p>
+                Durante la época de lluvias sus lagunas se expanden formando un mosaico de canales ideales para paseos en bote, aviturismo y fotografía de fauna. En su entorno destacan Isla Bonita, el turismo comunitario y el Museo Histórico Cultural Los Chonos.
+              </p>
+              <ul class="fact-list">
+                <li><strong>Superficie</strong><span>22.500 hectáreas protegidas.</span></li>
+                <li><strong>Fauna</strong><span>Más de 120 especies de aves y monos aulladores.</span></li>
+                <li><strong>Actividad</strong><span>Navegación tranquila, caminatas y descanso en hamacas.</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 2. Malecón y Río Vinces -->
+          <article class="split reverse place-item" id="malecon-rio" data-category="rio naturaleza">
+            <figure class="split-media">
+              <img
+                src="assets/img/rio-babahoyo.jpg"
+                alt="Río tropical rodeado de vegetación en la provincia de Los Ríos, cuenca fluvial de Vinces"
+                width="1280"
+                height="720"
+                loading="lazy"
+              >
+              <figcaption>Paisaje fluvial representativo de la cuenca de Los Ríos.</figcaption>
+            </figure>
+            <div class="split-copy">
+              <span class="section-label">Río y recreación</span>
+              <h2>Malecón y Balneario de Agua Dulce</h2>
+              <p class="lead">
+                El corazón social y turístico de la ciudad se extiende a lo largo del río Vinces, reconocido históricamente como el primer balneario de agua dulce del Ecuador.
+              </p>
+              <p>
+                Durante el día, sus orillas invitan a contemplar el cauce y disfrutar de las playas de arena en verano. Al caer la tarde, el malecón reúne restaurantes, brisa fresca y una animada vida local alrededor del Parque Central.
+              </p>
+              <ul class="fact-list">
+                <li><strong>Ubicación</strong><span>Casco urbano, junto al río Vinces.</span></li>
+                <li><strong>Mejor hora</strong><span>Atardecer y noche por la brisa del río.</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 3. Iglesia San Lorenzo de Vinces -->
+          <article class="split place-item" id="iglesia-san-lorenzo" data-category="patrimonio">
+            <figure class="split-media portrait">
+              <img
+                src="assets/img/vinces-iglesia.jpg"
+                alt="Fachada principal de la Iglesia San Lorenzo en el centro de Vinces, Ecuador"
+                width="960"
+                height="1088"
+                loading="lazy"
+              >
+              <figcaption>Iglesia de Vinces, punto de referencia espiritual y urbano del cantón.</figcaption>
+            </figure>
+            <div class="split-copy">
+              <span class="section-label">Patrimonio urbano</span>
+              <h2>Iglesia San Lorenzo y Parque Central</h2>
+              <p class="lead">
+                El templo principal de la ciudad es un punto de encuentro cotidiano y escenario de las principales celebraciones patronales y cívicas de Vinces.
+              </p>
+              <p>
+                Frente a sus alrededores se articulan las plazas históricas, las antiguas viviendas de madera con balcones ventilados y los cafés tradicionales donde se conversa la historia de «París Chiquito».
+              </p>
+              <ul class="fact-list">
+                <li><strong>Entorno</strong><span>Centro histórico y zona comercial tradicional.</span></li>
+                <li><strong>Acceso</strong><span>Abierto al público durante el día y en celebraciones.</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 4. Casco Histórico y París Chiquito -->
+          <article class="split reverse place-item" id="casco-historico" data-category="patrimonio">
+            <figure class="split-media">
+              <img
+                src="assets/img/vinces-1909.jpg"
+                alt="Edificio histórico de la Casa Municipal de Vinces fotografiado en 1909"
+                width="1280"
+                height="914"
+                loading="lazy"
+              >
+              <figcaption>Arquitectura histórica de la época cacaotera (Casa Municipal, 1909).</figcaption>
+            </figure>
+            <div class="split-copy">
+              <span class="section-label">Historia cacaotera</span>
+              <h2>Casco Histórico y Torre Eiffel</h2>
+              <p class="lead">
+                El apodo de «París Chiquito» nace entre finales del siglo XIX e inicios del XX, cuando la prosperidad del cacao acercó la cultura y la moda francesa a las riberas del río.
+              </p>
+              <p>
+                Hoy la memoria de aquella época convive con la réplica de la Torre Eiffel —uno de los puntos fotográficos favoritos de quienes visitan la ciudad— y con el trazo clásico de las manzanas céntricas.
+              </p>
+              <ul class="fact-list">
+                <li><strong>Época clave</strong><span>Auge exportador de la «Pepa de Oro» (1880–1920).</span></li>
+                <li><strong>Recomendación</strong><span>Recorrido a pie junto al malecón y las plazas.</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 5. Regata Guayaquil - Vinces -->
+          <article class="split place-item" id="regata-nautica" data-category="rio">
+            <figure class="split-media">
+              <img
+                src="assets/img/vinces-regatas.jpg"
+                alt="Lanchas de competencia navegando en la Regata Guayaquil-Vinces"
+                width="960"
+                height="540"
+                loading="lazy"
+              >
+              <figcaption>Embarcaciones a motor fuera de borda durante la tradicional regata.</figcaption>
+            </figure>
+            <div class="split-copy">
+              <span class="section-label">Tradición y deporte</span>
+              <h2>Regata Náutica Guayaquil–Vinces</h2>
+              <p class="lead">
+                Una de las competencias fluviales más reconocidas del Ecuador, que conecta a la capital económica del país con el malecón de Vinces.
+              </p>
+              <p>
+                Cada edición convierte a las riberas del río en una fiesta popular con visitantes nacionales e internacionales, feria gastronómica y actividades culturales en toda la ciudad.
+              </p>
+              <ul class="fact-list">
+                <li><strong>Temporada</strong><span>Época invernal y festividades cantonales.</span></li>
+                <li><strong>Mejor vista</strong><span>Orillas del Malecón y accesos al río.</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 6. Ruta del Cacao -->
+          <article class="split reverse place-item" id="ruta-cacao" data-category="naturaleza patrimonio">
+            <figure class="split-media">
+              <img
+                src="assets/img/cacao-ecuador.jpg"
+                alt="Mazorcas maduras de cacao ecuatoriano creciendo en el tronco del árbol"
+                width="1280"
+                height="960"
+                loading="lazy"
+              >
+              <figcaption>Cacao fino de aroma, la histórica «Pepa de Oro» de la región.</figcaption>
+            </figure>
+            <div class="split-copy">
+              <span class="section-label">Agroturismo</span>
+              <h2>Fincas y herencia del cacao</h2>
+              <p class="lead">
+                Los suelos fértiles de Vinces y sus alrededores sostienen una tradición agrícola centenaria basada en el cultivo de cacao, maíz y plátano.
+              </p>
+              <p>
+                Visitar las zonas rurales permite conocer el proceso artesanal de cosecha, fermentación y secado del grano que dio fama internacional a la provincia de Los Ríos.
+              </p>
+            </div>
+          </article>
+
+          <!-- 7. Estadio 14 de Junio -->
+          <article class="split place-item" id="estadio-14-junio" data-category="rio patrimonio">
+            <figure class="split-media">
+              <img
+                src="assets/img/vinces-estadio.jpg"
+                alt="Vista de las instalaciones del Estadio 14 de Junio en Vinces, Ecuador"
+                width="1280"
+                height="960"
+                loading="lazy"
+              >
+              <figcaption>Estadio 14 de Junio, escenario deportivo del cantón.</figcaption>
+            </figure>
+            <div class="split-copy">
+              <span class="section-label">Vida local</span>
+              <h2>Estadio 14 de Junio y cultura deportiva</h2>
+              <p class="lead">
+                Un espacio emblemático de encuentro comunitario que refleja la pasión local por el fútbol y los eventos masivos del cantón.
+              </p>
+              <p>
+                Su nombre conmemora la fecha de cantonización de Vinces (14 de junio), una de las celebraciones cívicas más importantes del calendario fluminense.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Itinerario sugerido -->
+    <section class="section section-soft" aria-labelledby="titulo-itinerario">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header-copy">
+            <span class="section-label">Planifica tu día</span>
+            <h2 id="titulo-itinerario">Itinerario sugerido de fin de semana</h2>
+            <p class="lead">
+              Una propuesta sencilla para recorrer lo esencial de Vinces con calma entre la ciudad, el río y el humedal.
+            </p>
+          </div>
+        </div>
+
+        <div class="table-wrap" data-reveal>
+          <table class="info-table">
+            <thead>
+              <tr>
+                <th scope="col">Momento</th>
+                <th scope="col">Actividad recomendada</th>
+                <th scope="col">Zona</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Sábado mañana</strong></td>
+                <td>Paseo en bote y observación de aves en el Humedal Abras de Mantequilla e Isla Bonita.</td>
+                <td>Zona rural (10 km del centro)</td>
+              </tr>
+              <tr>
+                <td><strong>Sábado almuerzo</strong></td>
+                <td>Cazuela de camarón, sancocho de bocachico o seco de gallina criolla.</td>
+                <td>Restaurantes locales</td>
+              </tr>
+              <tr>
+                <td><strong>Sábado tarde</strong></td>
+                <td>Recorrido por la Iglesia San Lorenzo, la réplica de la Torre Eiffel y el Malecón al atardecer.</td>
+                <td>Casco central y ribera</td>
+              </tr>
+              <tr>
+                <td><strong>Domingo mañana</strong></td>
+                <td>Desayuno con humitas o muchín de plátano y caminata por la costa del río Vinces.</td>
+                <td>Malecón y mercado local</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="titulo-cta-lugares">
+      <div class="container cta-band-inner">
+        <div>
+          <h2 id="titulo-cta-lugares">¿Listo para probar la cocina vinceña?</h2>
+          <p>
+            Continúa el recorrido por los platos típicos de maíz tierno, río y plátano verde que acompañan cada visita a Vinces.
+          </p>
+        </div>
+        <a class="btn btn-light" href="gastronomia.html">Explorar gastronomía</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Vinces</p>
+          <p class="footer-desc">
+            Portal informativo y turístico dedicado al cantón Vinces, provincia de Los Ríos, Ecuador. Patrimonio fluvial, naturaleza y gastronomía montubia.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-title">Explorar</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="lugares.html">Lugares de interés</a></li>
+            <li><a href="gastronomia.html">Gastronomía</a></li>
+            <li><a href="contacto.html">Contacto / Reservas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Ubicación</h3>
+          <ul class="footer-links">
+            <li>Cantón Vinces, Provincia de Los Ríos</li>
+            <li>República del Ecuador</li>
+            <li><a href="contacto.html">Formulario de consultas</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Guía Turística de Vinces. Proyecto front-end demostrativo.</p>
+        <p>Fotografías de referencia: <a href="https://commons.wikimedia.org/wiki/Category:Vinces" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> (licencias CC / Dominio público).</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
